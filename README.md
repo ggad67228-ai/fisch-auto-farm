@@ -1,26 +1,25 @@
-# FISCH AUTO FARM — Screen Helper
+# FISCH SCREEN HELPER
 
-A small Windows desktop screen-helper prototype for Fisch.
+A Windows screen-visualization helper with a dark Tkinter interface.
 
-## What it does
-- Shows a live preview of your selected monitor.
-- Lets you pause/resume the preview and take screenshots.
-- Provides a manual fishing-session counter.
-- Uses a dark interface.
+## Features
+- Live monitor preview.
+- Optional highlighting of bright, low-saturation shapes using OpenCV.
+- Screenshot saving to Pictures/FischScreenHelper.
+- Manual fish counter.
+- Monitor selection and pause/resume.
 
-## What it does not do
-- It does not automate gameplay, move the Roblox character, cast a rod, control the fishing minigame, or bypass anti-cheat.
-- You remain in control of all in-game actions.
+## Important limits
+This is a visual aid only. It does not automate gameplay, move the Roblox character, cast a rod, control the fishing minigame, or bypass anti-cheat. Highlighting is generic and may mark unrelated bright objects.
 
 ## Run on Windows
 1. Install Python 3.11 or newer.
-2. Open a terminal in this folder.
-3. Run: `py -m pip install -r requirements.txt`
-4. Run: `py main.py`
+2. In this folder run: `py -m pip install -r requirements.txt`
+3. Run: `py main.py`
 
-## Build an EXE (optional)
+## Build an EXE
 `py -m pip install pyinstaller`
 
 `py -m PyInstaller --onefile --windowed --name FischScreenHelper main.py`
 
-The EXE will be in the `dist` folder.
+The EXE will be created in `dist/FischScreenHelper.exe`.
